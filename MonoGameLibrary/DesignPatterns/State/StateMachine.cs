@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using Microsoft.Xna.Framework;
-using MonoGameLibrary.Log;
+//using MonoGameLibrary.Log;
 
 
 namespace MonoGameLibrary;
@@ -42,7 +42,7 @@ public class StateMachine
 		{
 			if (state == CurrentState)
 			{
-				Logger.Log("Redundant attempt to transition to state ", LogLevel.Warning);
+//				Logger.Log("Redundant attempt to transition to state ", LogLevel.Warning);
 			}
 			else
 			{
@@ -53,7 +53,7 @@ public class StateMachine
 		}
 		else
 		{
-			throw new KeyNotFoundException("No state with name: " + nameof(newState));
+//			throw new KeyNotFoundException("No state with name: " + nameof(newState));
 		}
 	}
 }
