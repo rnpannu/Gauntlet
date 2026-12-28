@@ -4,7 +4,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Content", "Gauntlet\Content
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gauntlet.DesktopGL", "Gauntlet\Platforms\DesktopGL\Gauntlet.DesktopGL.csproj", "{1B77C7CC-C47F-4E85-AC9F-DB2DF46E9A46}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonoGameLibrary", "..\MonoGameLibrary\MonoGameLibrary.csproj", "{6D09B5FE-86B6-485C-B4CF-35CF14F7D980}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonoGameLibrary", "MonoGameLibrary\MonoGameLibrary.csproj", "{32E3DB79-9D26-461D-801A-D2D93EBA087A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,9 +20,9 @@ Global
 		{1B77C7CC-C47F-4E85-AC9F-DB2DF46E9A46}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1B77C7CC-C47F-4E85-AC9F-DB2DF46E9A46}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1B77C7CC-C47F-4E85-AC9F-DB2DF46E9A46}.Release|Any CPU.Build.0 = Release|Any CPU
-		{6D09B5FE-86B6-485C-B4CF-35CF14F7D980}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{6D09B5FE-86B6-485C-B4CF-35CF14F7D980}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{6D09B5FE-86B6-485C-B4CF-35CF14F7D980}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{6D09B5FE-86B6-485C-B4CF-35CF14F7D980}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32E3DB79-9D26-461D-801A-D2D93EBA087A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32E3DB79-9D26-461D-801A-D2D93EBA087A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32E3DB79-9D26-461D-801A-D2D93EBA087A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32E3DB79-9D26-461D-801A-D2D93EBA087A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
